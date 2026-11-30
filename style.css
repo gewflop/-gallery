@@ -103,10 +103,10 @@ h1 {
 .snow_man {
   position: absolute;
   top: -50px;
-  right: 10px;
+  right: -50px;
   background: var(--bage-bg-color);
   color: var(--color);
-  font-size: 12px;
+  font-size: 22px;
   font-weight: bold;
   padding: 5px 8px;
   border-radius: 12px;
